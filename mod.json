@@ -1,0 +1,13 @@
+{
+  "geode": "3.8.0",
+  "gd": {
+    "win": "2.206",
+    "android": "2.206",
+    "mac": "2.206"
+  },
+  "id": "frost.modmenu",
+  "name": "Frost Mod Menu",
+  "version": "v1.0.0",
+  "developer": "Frost",
+  "description": "Frost Mod Menu ported to Geode with Noclip, Safe Mode, and visual effects."
+}
